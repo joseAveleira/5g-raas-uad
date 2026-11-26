@@ -81,7 +81,7 @@ It also holds the validation on the later capture. The two five-feature models w
 ## Provenance, checks and data handling
 
 - The source CSV matches the November PCAP in frame numbers, lengths and microsecond timestamps.
-- Byte grouping retains 61,501 and 53,832 network observations in October and November respectively.
+- Byte grouping removes 61,501 and 53,832 repeated network observations in October and November respectively, and retains 61,502 and 53,862.
 - Complete inner headers are additionally recovered from 26,929 partial bodies across both captures.
 - The reference decoder was compared against TShark on 88,299 complete observations and against Scapy on 1,261 stratified observations.
 - The resource includes original network identifiers and service names; it is **not an anonymized dataset**. Treat source identifiers as capture-specific context.
