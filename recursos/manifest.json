@@ -30,5 +30,13 @@
     "original_bytes": 706,
     "stored_bytes": 706,
     "stored_sha256": "dd84e3b381aaefceb56ab87f9bc6390604a24fab3b1d13d8e18a3d65fa27c7fb"
+  },
+  {
+    "file": "ataques_2026-11-26_13-56.txt",
+    "stored_as": "recursos/ataques_2026-11-26_13-56.txt",
+    "original_sha256": "389fcff4a27e88d57768d50d2e5ce0635ed1bb94eef657d51e07205f9b58a0fd",
+    "original_bytes": 137,
+    "stored_bytes": 137,
+    "stored_sha256": "389fcff4a27e88d57768d50d2e5ce0635ed1bb94eef657d51e07205f9b58a0fd"
   }
 ]

@@ -1,0 +1,829 @@
+{
+ "tshark": "TShark (Wireshark) 4.6.9 (v4.6.9-0-g2d548b197c75).",
+ "rows": 107694,
+ "exported_columns": 82,
+ "distinct_fields": 74,
+ "identical_columns": 58,
+ "empty_columns_in_csv": 13,
+ "columns_with_differences": [
+  {
+   "column": "frame_time_delta",
+   "field": "frame.time_delta",
+   "status": "differs",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107693,
+   "matching_rows": 107693,
+   "different_rows": 1
+  },
+  {
+   "column": "frame_time_delta_displayed",
+   "field": "frame.time_delta_displayed",
+   "status": "differs",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107693,
+   "matching_rows": 107693,
+   "different_rows": 1
+  },
+  {
+   "column": "frame_protocols",
+   "field": "frame.protocols",
+   "status": "differs",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107694,
+   "matching_rows": 107480,
+   "different_rows": 214
+  },
+  {
+   "column": "tcp_analysis_bytes_in_flight",
+   "field": "tcp.analysis.bytes_in_flight",
+   "status": "differs",
+   "populated_in_csv": 2890,
+   "populated_in_export": 2856,
+   "matching_rows": 107660,
+   "different_rows": 34
+  },
+  {
+   "column": "tcp_analysis_ack_rtt",
+   "field": "tcp.analysis.ack_rtt",
+   "status": "differs",
+   "populated_in_csv": 1545,
+   "populated_in_export": 1545,
+   "matching_rows": 107693,
+   "different_rows": 1
+  },
+  {
+   "column": "http_request_uri",
+   "field": "http.request.uri",
+   "status": "differs",
+   "populated_in_csv": 5,
+   "populated_in_export": 10,
+   "matching_rows": 107689,
+   "different_rows": 5
+  },
+  {
+   "column": "http_request_full_uri",
+   "field": "http.request.full_uri",
+   "status": "differs",
+   "populated_in_csv": 5,
+   "populated_in_export": 10,
+   "matching_rows": 107689,
+   "different_rows": 5
+  },
+  {
+   "column": "tls_handshake_type",
+   "field": "tls.handshake.type",
+   "status": "differs",
+   "populated_in_csv": 262,
+   "populated_in_export": 267,
+   "matching_rows": 107689,
+   "different_rows": 5
+  },
+  {
+   "column": "tls_handshake_version",
+   "field": "tls.handshake.version",
+   "status": "differs",
+   "populated_in_csv": 262,
+   "populated_in_export": 267,
+   "matching_rows": 107689,
+   "different_rows": 5
+  },
+  {
+   "column": "tls_record_content_type",
+   "field": "tls.record.content_type",
+   "status": "differs",
+   "populated_in_csv": 562,
+   "populated_in_export": 586,
+   "matching_rows": 107656,
+   "different_rows": 38
+  },
+  {
+   "column": "tls_handshake_extensions_server_name",
+   "field": "tls.handshake.extensions_server_name",
+   "status": "differs",
+   "populated_in_csv": 134,
+   "populated_in_export": 139,
+   "matching_rows": 107689,
+   "different_rows": 5
+  }
+ ],
+ "columns_added_after_export": [
+  "label",
+  "timestamp_human",
+  "type"
+ ],
+ "command": "tshark -n -r ransomware-3.pcap -T fields -E header=y -E separator=, -E quote=d -E occurrence=f -e frame.number -e frame.time_epoch -e frame.len -e frame.time_delta -e frame.time_delta_displayed -e frame.protocols -e frame.cap_len -e sll.pkttype -e eth.src -e eth.dst -e ip.src -e ip.dst -e ip.proto -e ip.len -e ip.ttl -e ip.flags.df -e ip.flags.mf -e ip.id -e ip.hdr_len -e ip.dsfield -e udp.srcport -e udp.dstport -e udp.length -e udp.checksum -e udp.stream -e gtp.message -e gtp.teid -e gtp.length -e gtp.flags -e sctp.srcport -e sctp.dstport -e sctp.port -e sctp.checksum -e ngap.procedureCode -e tcp.srcport -e tcp.dstport -e tcp.len -e tcp.flags -e tcp.flags.syn -e tcp.flags.ack -e tcp.flags.fin -e tcp.flags.reset -e tcp.window_size -e tcp.stream -e tcp.seq -e tcp.ack -e tcp.analysis.bytes_in_flight -e tcp.analysis.ack_rtt -e quic.version -e quic.packet_length -e quic.header_form -e quic.long.packet_type -e quic.short -e dns.qry.name -e dns.qry.type -e dns.flags.response -e dns.a -e dns.aaaa -e dns.count.queries -e dns.count.answers -e http.request.method -e http.request.uri -e http.request.full_uri -e http.response.code -e http.user_agent -e http.content_length -e http.host -e tls.handshake.type -e tls.handshake.version -e tls.record.content_type -e tls.handshake.extensions_server_name -e tls.handshake.cert_url.url_hash -e icmp.type -e icmp.code",
+ "columns": [
+  {
+   "column": "frame_number",
+   "field": "frame.number",
+   "status": "identical",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107694,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "frame_time_epoch",
+   "field": "frame.time_epoch",
+   "status": "identical",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107694,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "frame_len",
+   "field": "frame.len",
+   "status": "identical",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107694,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "frame_time_delta",
+   "field": "frame.time_delta",
+   "status": "differs",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107693,
+   "matching_rows": 107693,
+   "different_rows": 1
+  },
+  {
+   "column": "frame_time_delta_displayed",
+   "field": "frame.time_delta_displayed",
+   "status": "differs",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107693,
+   "matching_rows": 107693,
+   "different_rows": 1
+  },
+  {
+   "column": "frame_protocols",
+   "field": "frame.protocols",
+   "status": "differs",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107694,
+   "matching_rows": 107480,
+   "different_rows": 214
+  },
+  {
+   "column": "frame_cap_len",
+   "field": "frame.cap_len",
+   "status": "identical",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107694,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "sll_pkttype",
+   "field": "sll.pkttype",
+   "status": "identical",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107694,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "eth_src",
+   "field": "eth.src",
+   "status": "empty in the CSV",
+   "populated_in_csv": 0,
+   "populated_in_export": 0
+  },
+  {
+   "column": "eth_dst",
+   "field": "eth.dst",
+   "status": "empty in the CSV",
+   "populated_in_csv": 0,
+   "populated_in_export": 0
+  },
+  {
+   "column": "ip_src",
+   "field": "ip.src",
+   "status": "empty in the CSV; values are in ip_src_1",
+   "populated_in_csv": 0,
+   "populated_in_export": 107694
+  },
+  {
+   "column": "ip_dst",
+   "field": "ip.dst",
+   "status": "empty in the CSV; values are in ip_dst_1",
+   "populated_in_csv": 0,
+   "populated_in_export": 107694
+  },
+  {
+   "column": "ip_proto",
+   "field": "ip.proto",
+   "status": "empty in the CSV; values are in ip_proto_1",
+   "populated_in_csv": 0,
+   "populated_in_export": 107694
+  },
+  {
+   "column": "ip_len",
+   "field": "ip.len",
+   "status": "empty in the CSV; values are in ip_len_1",
+   "populated_in_csv": 0,
+   "populated_in_export": 107694
+  },
+  {
+   "column": "ip_ttl",
+   "field": "ip.ttl",
+   "status": "empty in the CSV; values are in ip_ttl_1",
+   "populated_in_csv": 0,
+   "populated_in_export": 107694
+  },
+  {
+   "column": "ip_flags_df",
+   "field": "ip.flags.df",
+   "status": "identical",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107694,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "ip_flags_mf",
+   "field": "ip.flags.mf",
+   "status": "identical",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107694,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "ip_id",
+   "field": "ip.id",
+   "status": "identical",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107694,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "ip_hdr_len",
+   "field": "ip.hdr_len",
+   "status": "identical",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107694,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "ip_dsfield",
+   "field": "ip.dsfield",
+   "status": "identical",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107694,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "udp_srcport",
+   "field": "udp.srcport",
+   "status": "empty in the CSV; values are in udp_srcport_1",
+   "populated_in_csv": 0,
+   "populated_in_export": 84994
+  },
+  {
+   "column": "udp_dstport",
+   "field": "udp.dstport",
+   "status": "empty in the CSV; values are in udp_dstport_1",
+   "populated_in_csv": 0,
+   "populated_in_export": 84994
+  },
+  {
+   "column": "udp_length",
+   "field": "udp.length",
+   "status": "empty in the CSV; values are in udp_length_1",
+   "populated_in_csv": 0,
+   "populated_in_export": 84994
+  },
+  {
+   "column": "udp_checksum",
+   "field": "udp.checksum",
+   "status": "identical",
+   "populated_in_csv": 84994,
+   "populated_in_export": 84994,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "udp_stream",
+   "field": "udp.stream",
+   "status": "identical",
+   "populated_in_csv": 84994,
+   "populated_in_export": 84994,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "gtp_message",
+   "field": "gtp.message",
+   "status": "identical",
+   "populated_in_csv": 84994,
+   "populated_in_export": 84994,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "gtp_teid",
+   "field": "gtp.teid",
+   "status": "identical",
+   "populated_in_csv": 84994,
+   "populated_in_export": 84994,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "gtp_length",
+   "field": "gtp.length",
+   "status": "identical",
+   "populated_in_csv": 84994,
+   "populated_in_export": 84994,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "gtp_flags",
+   "field": "gtp.flags",
+   "status": "identical",
+   "populated_in_csv": 84994,
+   "populated_in_export": 84994,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "sctp_srcport",
+   "field": "sctp.srcport",
+   "status": "identical",
+   "populated_in_csv": 148,
+   "populated_in_export": 148,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "sctp_dstport",
+   "field": "sctp.dstport",
+   "status": "identical",
+   "populated_in_csv": 148,
+   "populated_in_export": 148,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "sctp_port",
+   "field": "sctp.port",
+   "status": "identical",
+   "populated_in_csv": 148,
+   "populated_in_export": 148,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "sctp_checksum",
+   "field": "sctp.checksum",
+   "status": "identical",
+   "populated_in_csv": 148,
+   "populated_in_export": 148,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "ngap_procedureCode",
+   "field": "ngap.procedureCode",
+   "status": "identical",
+   "populated_in_csv": 36,
+   "populated_in_export": 36,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "ip_src_1",
+   "field": "ip.src",
+   "status": "identical",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107694,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "ip_dst_1",
+   "field": "ip.dst",
+   "status": "identical",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107694,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "ip_proto_1",
+   "field": "ip.proto",
+   "status": "identical",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107694,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "ip_len_1",
+   "field": "ip.len",
+   "status": "identical",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107694,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "ip_ttl_1",
+   "field": "ip.ttl",
+   "status": "identical",
+   "populated_in_csv": 107694,
+   "populated_in_export": 107694,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "tcp_srcport",
+   "field": "tcp.srcport",
+   "status": "identical",
+   "populated_in_csv": 19602,
+   "populated_in_export": 19602,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "tcp_dstport",
+   "field": "tcp.dstport",
+   "status": "identical",
+   "populated_in_csv": 19602,
+   "populated_in_export": 19602,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "tcp_len",
+   "field": "tcp.len",
+   "status": "identical",
+   "populated_in_csv": 19602,
+   "populated_in_export": 19602,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "tcp_flags",
+   "field": "tcp.flags",
+   "status": "identical",
+   "populated_in_csv": 19602,
+   "populated_in_export": 19602,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "tcp_flags_syn",
+   "field": "tcp.flags.syn",
+   "status": "identical",
+   "populated_in_csv": 19602,
+   "populated_in_export": 19602,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "tcp_flags_ack",
+   "field": "tcp.flags.ack",
+   "status": "identical",
+   "populated_in_csv": 19602,
+   "populated_in_export": 19602,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "tcp_flags_fin",
+   "field": "tcp.flags.fin",
+   "status": "identical",
+   "populated_in_csv": 19602,
+   "populated_in_export": 19602,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "tcp_flags_reset",
+   "field": "tcp.flags.reset",
+   "status": "identical",
+   "populated_in_csv": 19602,
+   "populated_in_export": 19602,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "tcp_window_size",
+   "field": "tcp.window_size",
+   "status": "identical",
+   "populated_in_csv": 19602,
+   "populated_in_export": 19602,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "tcp_stream",
+   "field": "tcp.stream",
+   "status": "identical",
+   "populated_in_csv": 19602,
+   "populated_in_export": 19602,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "tcp_seq",
+   "field": "tcp.seq",
+   "status": "identical",
+   "populated_in_csv": 19602,
+   "populated_in_export": 19602,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "tcp_ack",
+   "field": "tcp.ack",
+   "status": "identical",
+   "populated_in_csv": 19602,
+   "populated_in_export": 19602,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "tcp_analysis_bytes_in_flight",
+   "field": "tcp.analysis.bytes_in_flight",
+   "status": "differs",
+   "populated_in_csv": 2890,
+   "populated_in_export": 2856,
+   "matching_rows": 107660,
+   "different_rows": 34
+  },
+  {
+   "column": "tcp_analysis_ack_rtt",
+   "field": "tcp.analysis.ack_rtt",
+   "status": "differs",
+   "populated_in_csv": 1545,
+   "populated_in_export": 1545,
+   "matching_rows": 107693,
+   "different_rows": 1
+  },
+  {
+   "column": "udp_srcport_1",
+   "field": "udp.srcport",
+   "status": "identical",
+   "populated_in_csv": 84994,
+   "populated_in_export": 84994,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "udp_dstport_1",
+   "field": "udp.dstport",
+   "status": "identical",
+   "populated_in_csv": 84994,
+   "populated_in_export": 84994,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "udp_length_1",
+   "field": "udp.length",
+   "status": "identical",
+   "populated_in_csv": 84994,
+   "populated_in_export": 84994,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "quic_version",
+   "field": "quic.version",
+   "status": "identical",
+   "populated_in_csv": 1468,
+   "populated_in_export": 1468,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "quic_packet_length",
+   "field": "quic.packet_length",
+   "status": "identical",
+   "populated_in_csv": 45444,
+   "populated_in_export": 45444,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "quic_header_form",
+   "field": "quic.header_form",
+   "status": "identical",
+   "populated_in_csv": 45444,
+   "populated_in_export": 45444,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "quic_long_packet_type",
+   "field": "quic.long.packet_type",
+   "status": "identical",
+   "populated_in_csv": 1468,
+   "populated_in_export": 1468,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "quic_short",
+   "field": "quic.short",
+   "status": "identical",
+   "populated_in_csv": 44190,
+   "populated_in_export": 44190,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "dns_qry_name",
+   "field": "dns.qry.name",
+   "status": "identical",
+   "populated_in_csv": 100,
+   "populated_in_export": 100,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "dns_qry_type",
+   "field": "dns.qry.type",
+   "status": "identical",
+   "populated_in_csv": 100,
+   "populated_in_export": 100,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "dns_flags_response",
+   "field": "dns.flags.response",
+   "status": "identical",
+   "populated_in_csv": 100,
+   "populated_in_export": 100,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "dns_a",
+   "field": "dns.a",
+   "status": "identical",
+   "populated_in_csv": 28,
+   "populated_in_export": 28,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "dns_aaaa",
+   "field": "dns.aaaa",
+   "status": "identical",
+   "populated_in_csv": 2,
+   "populated_in_export": 2,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "dns_count_queries",
+   "field": "dns.count.queries",
+   "status": "identical",
+   "populated_in_csv": 100,
+   "populated_in_export": 100,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "dns_count_answers",
+   "field": "dns.count.answers",
+   "status": "identical",
+   "populated_in_csv": 100,
+   "populated_in_export": 100,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "http_request_method",
+   "field": "http.request.method",
+   "status": "identical",
+   "populated_in_csv": 5,
+   "populated_in_export": 5,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "http_request_uri",
+   "field": "http.request.uri",
+   "status": "differs",
+   "populated_in_csv": 5,
+   "populated_in_export": 10,
+   "matching_rows": 107689,
+   "different_rows": 5
+  },
+  {
+   "column": "http_request_full_uri",
+   "field": "http.request.full_uri",
+   "status": "differs",
+   "populated_in_csv": 5,
+   "populated_in_export": 10,
+   "matching_rows": 107689,
+   "different_rows": 5
+  },
+  {
+   "column": "http_response_code",
+   "field": "http.response.code",
+   "status": "identical",
+   "populated_in_csv": 5,
+   "populated_in_export": 5,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "http_user_agent",
+   "field": "http.user_agent",
+   "status": "identical",
+   "populated_in_csv": 5,
+   "populated_in_export": 5,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "http_content_length",
+   "field": "http.content_length",
+   "status": "identical",
+   "populated_in_csv": 2,
+   "populated_in_export": 2,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "http_host",
+   "field": "http.host",
+   "status": "identical",
+   "populated_in_csv": 5,
+   "populated_in_export": 5,
+   "matching_rows": 107694,
+   "different_rows": 0
+  },
+  {
+   "column": "tls_handshake_type",
+   "field": "tls.handshake.type",
+   "status": "differs",
+   "populated_in_csv": 262,
+   "populated_in_export": 267,
+   "matching_rows": 107689,
+   "different_rows": 5
+  },
+  {
+   "column": "tls_handshake_version",
+   "field": "tls.handshake.version",
+   "status": "differs",
+   "populated_in_csv": 262,
+   "populated_in_export": 267,
+   "matching_rows": 107689,
+   "different_rows": 5
+  },
+  {
+   "column": "tls_record_content_type",
+   "field": "tls.record.content_type",
+   "status": "differs",
+   "populated_in_csv": 562,
+   "populated_in_export": 586,
+   "matching_rows": 107656,
+   "different_rows": 38
+  },
+  {
+   "column": "tls_handshake_extensions_server_name",
+   "field": "tls.handshake.extensions_server_name",
+   "status": "differs",
+   "populated_in_csv": 134,
+   "populated_in_export": 139,
+   "matching_rows": 107689,
+   "different_rows": 5
+  },
+  {
+   "column": "tls_handshake_cert_url_url_hash",
+   "field": "tls.handshake.cert_url.url_hash",
+   "status": "empty in the CSV",
+   "populated_in_csv": 0,
+   "populated_in_export": 0
+  },
+  {
+   "column": "icmp_type",
+   "field": "icmp.type",
+   "status": "empty in the CSV",
+   "populated_in_csv": 0,
+   "populated_in_export": 0
+  },
+  {
+   "column": "icmp_code",
+   "field": "icmp.code",
+   "status": "empty in the CSV",
+   "populated_in_csv": 0,
+   "populated_in_export": 0
+  }
+ ]
+}

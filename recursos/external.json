@@ -1,0 +1,12 @@
+[
+  {
+    "file": "raas_2.pcap",
+    "role": "validation capture (capture C), 26 November 2026",
+    "stored_as": "raas_2.pcap.gz",
+    "original_sha256": "9549dc4eec3f6435fac117d74d9b08bcc8b71c7f0ead87c83906cf58606a935d",
+    "original_bytes": 390832326,
+    "stored_sha256": "2b5a7696ae27ee797bb0099a2328c3ee160fa060f01899c495ae5e53e888391c",
+    "stored_bytes": 184075587,
+    "location": "https://doi.org/10.5281/zenodo.24566750"
+  }
+]

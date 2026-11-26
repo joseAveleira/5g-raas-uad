@@ -1,0 +1,3 @@
+execution,ue,start_s,stop_s,first_service_packet_s,last_service_packet_s,delay_start_to_first_packet_s,last_packet_minus_stop_s,first_syn_s,last_fin_or_rst_s,connections,packets_after_stop,bytes_after_stop,connections_active_after_stop
+1,12.1.1.133,31.028224,157.317,36.504902,145.724538,5.476678,-11.592462000000012,36.504902,145.724538,19,0,0,0
+2,12.1.1.131,220.543735,273.653684,224.229933,277.82587,3.6861979999999903,4.172186000000011,224.229933,277.626786,17,508,472080,6

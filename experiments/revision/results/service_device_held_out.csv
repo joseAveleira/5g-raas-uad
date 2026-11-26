@@ -1,0 +1,10 @@
+design,held_out_ue,group,model,train_neg,train_pos,test_neg,test_pos,tn,fp,fn,tp,sensitivity,specificity
+"train A without this UE, test B on this UE",12.1.1.131,directional,forest,129,18,22,17,22,0,1,16,0.9411764705882353,1.0
+"train A without this UE, test B on this UE",12.1.1.131,selected_5,forest,129,18,22,17,22,0,0,17,1.0,1.0
+"train A without this UE, test B on this UE",12.1.1.131,directional,logistic,129,18,22,17,22,0,0,17,1.0,1.0
+"train A without this UE, test B on this UE",12.1.1.133,directional,forest,43,21,21,19,21,0,2,17,0.8947368421052632,1.0
+"train A without this UE, test B on this UE",12.1.1.133,selected_5,forest,43,21,21,19,21,0,2,17,0.8947368421052632,1.0
+"train A without this UE, test B on this UE",12.1.1.133,directional,logistic,43,21,21,19,21,0,0,19,1.0,1.0
+"train A without this UE, test B on this UE",12.1.1.139,directional,forest,90,39,11,0,11,0,0,0,,1.0
+"train A without this UE, test B on this UE",12.1.1.139,selected_5,forest,90,39,11,0,11,0,0,0,,1.0
+"train A without this UE, test B on this UE",12.1.1.139,directional,logistic,90,39,11,0,11,0,0,0,,1.0

@@ -1,8 +1,8 @@
 # 5G-RaaS-UAD: traffic data and reproducible analysis
 
-Research materials for **A network traffic dataset of Android ransomware execution in a private 5G standalone network**.
+Research materials for **Observing Android ransomware from the core of a private 5G standalone network: a labelled dataset and protocol-level characterisation**.
 
-This resource combines an original labelled CSV, two original packet captures, the available execution log, analysis code, prepared feature tables and recorded results. The captures contain network traffic, not an executable ransomware sample. All processing is offline.
+This resource combines an original labelled CSV, two original packet captures, a later validation capture, the available execution log, analysis code, prepared feature tables and recorded results. The captures contain network traffic, not an executable ransomware sample. All processing is offline.
 
 ## Is the original CSV obsolete?
 
@@ -16,8 +16,12 @@ The CSV is not a complete view of the inner traffic. Some columns are empty, rep
 | `ransomware-3.pcap` | 7 November 2025 | 107,694 | Acquisition corresponding to the labelled CSV |
 | `ransomware_dataset.csv` | 7 November 2025 | 107,694 | Preserved labelled export |
 | `attack_log_wireshark.txt` | 7 November 2025 | 4 events | Two execution intervals; reproduces every CSV label |
+| `raas_2.pcap` | 26 November 2026 | 358,754 | Validation capture; used once, with the published models |
+| `ataques_2026-11-26_13-56.txt` | 26 November 2026 | 3 intervals | Operator marks of the three executions of the validation capture |
 
 Large source files are compressed losslessly with gzip. See [`recursos/manifest.json`](recursos/manifest.json) for compressed and original SHA-256 checksums. No original capture bytes, packet times or labels have been changed.
+
+The validation capture `raas_2.pcap` (390,832,326 bytes) is too large for this repository. It is part of the archived release of this resource on Zenodo (https://doi.org/10.5281/zenodo.24566750); [`recursos/external.json`](recursos/external.json) gives its location and SHA-256 checksums. Place it in `recursos/` to rerun `experiments/revision/validation_session.py`.
 
 ## Start with the prepared data
 
@@ -68,6 +72,12 @@ The five selected features in the reference fit are `up_size_mean`, `down_size_m
 
 The analysis is exploratory, with two acquisition days and limited device/service diversity. No cross-family, cross-site or universal malware-detection claim is supported. See the [CSV protocol](experiments/PROTOCOL.md) and [PCAP protocol](experiments/pcap_analysis/PROTOCOL.md).
 
+## Analyses added during peer review
+
+[`experiments/revision/`](experiments/revision/README.md) holds the analyses added during the review of the manuscript: label-permutation controls, seed variability, near-duplicate and ablation checks of the service task, a conformance suite for the parser, the recovered TShark export command of the CSV and an acquisition checklist.
+
+It also holds the validation on the later capture. The two five-feature models were refitted exactly as published and applied once to `raas_2.pcap`, which played no part in any design choice. The service model keeps balanced accuracy 0.922 on 191 connections to a new server. The execution-period model falls to 0.540 and classifies 74 of 75 benign-upload windows as execution: it responds to uploads, not to ransomware.
+
 ## Provenance, checks and data handling
 
 - The source CSV matches the November PCAP in frame numbers, lengths and microsecond timestamps.
@@ -83,4 +93,4 @@ Diego Narciandi-Rodríguez; Jose Aveleira-Mata; María Teresa García-Ordás; Ja
 
 Use [`CITATION.cff`](CITATION.cff) to cite the research resource. The manuscript is a work in preparation/submission, not a published journal article. This repository does not assign authorship to software tools.
 
-The original CSV was shared by its creators on [Figshare](https://figshare.com/s/160750e5d36974bb4c71?file=59439863) under CC BY 4.0. This release uses **CC BY 4.0 for data, results and documentation**, and **MIT for the analysis software**; see [LICENSE.md](LICENSE.md). The inspected Figshare link was a private sharing link and did not provide a public DOI. Cite release `v1.0.0` or a specific commit for reproducibility.
+The original CSV was shared by its creators on [Figshare](https://figshare.com/s/160750e5d36974bb4c71?file=59439863) under CC BY 4.0. This release uses **CC BY 4.0 for data, results and documentation**, and **MIT for the analysis software**; see [LICENSE.md](LICENSE.md). The inspected Figshare link was a private sharing link and did not provide a public DOI. Cite release `v1.1.0` (https://doi.org/10.5281/zenodo.24566750) or a specific commit for reproducibility.

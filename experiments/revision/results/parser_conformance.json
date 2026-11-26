@@ -1,0 +1,51 @@
+{
+  "failures": [],
+  "valid_packets": 768,
+  "truncation_sweep": {
+    "cases": 5448,
+    "decoded": 3600,
+    "rejected": 912,
+    "skipped": 936
+  },
+  "malformed": {
+    "extension length zero": "rejected",
+    "extension length beyond message": "rejected",
+    "more than 32 extension headers": "rejected",
+    "GTP length shorter than optional header": "rejected",
+    "inner IHL below 5": "rejected",
+    "inner total length below IHL": "rejected",
+    "inner IPv6": "rejected",
+    "inner non-initial fragment": "rejected",
+    "TCP data offset below 5": "rejected",
+    "TCP data offset beyond datagram": "rejected",
+    "outer protocol TCP": "skipped",
+    "outer non-initial fragment": "skipped",
+    "other UDP ports": "skipped",
+    "GTP version 2": "skipped",
+    "GTP prime (PT=0)": "skipped",
+    "GTP-U echo request": "skipped",
+    "GTP-U error indication": "skipped",
+    "GTP-U end marker": "skipped",
+    "not IPv4 ethertype": "skipped",
+    "frame shorter than 36 bytes": "skipped"
+  },
+  "random_mutation": {
+    "cases": 50000,
+    "decoded": 31242,
+    "rejected": 10099,
+    "skipped": 8659
+  },
+  "real_captures": [
+    {
+      "capture": "ransomware-2",
+      "decoded": 61470,
+      "parse_errors": 0
+    },
+    {
+      "capture": "ransomware-3",
+      "decoded": 53758,
+      "parse_errors": 0
+    }
+  ],
+  "failed_checks": 0
+}
