@@ -38,5 +38,13 @@
     "original_bytes": 137,
     "stored_bytes": 137,
     "stored_sha256": "389fcff4a27e88d57768d50d2e5ce0635ed1bb94eef657d51e07205f9b58a0fd"
+  },
+  {
+    "file": "sesion_2026-11-27_11-46.txt",
+    "stored_as": "recursos/sesion_2026-11-27_11-46.txt",
+    "original_sha256": "6f36cef38415b234e8566e78f0503b71fb007a94a2401df93680cd34120fbdeb",
+    "original_bytes": 1079,
+    "stored_bytes": 1079,
+    "stored_sha256": "6f36cef38415b234e8566e78f0503b71fb007a94a2401df93680cd34120fbdeb"
   }
 ]

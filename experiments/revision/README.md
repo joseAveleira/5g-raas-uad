@@ -99,3 +99,41 @@ Device mapping in capture C, by the same criterion as in capture B and in agreem
 | 12.1.1.133 | Crosscall Z5, Android 12 | first |
 | 12.1.1.134 | Samsung S23 Ultra, Android 16 | second |
 | 12.1.1.138 | Samsung S23 Ultra, Android 16 | third |
+
+## Unfiltered session (capture D)
+
+Capture D repeats the session of capture C one day later without a capture filter. Nothing was fitted or tuned on it.
+
+| | |
+|---|---|
+| Raw capture | `raas_3_completa.pcap`, 1,165,495,777 bytes, 3,525,080 frames, 1,624.5 s (not released: it also holds internal traffic of the core host) |
+| Released view | `raas_3_n2n3.pcap`, 319,450,758 bytes, 413,591 frames: what the capture filter of captures A to C keeps (324,795 frames) plus the non-initial fragments between the two N3 endpoints (88,796 frames) |
+| Date | 27 November 2026, 11:45:55 to 12:12:59 local time (UTC+1) |
+| SHA-256 of the released view | `0b31a6a9308f286cc04e28306c4978b3eadc45ccf14fc5c9f3a086584014863d` |
+| Operator marks | `sesion_2026-11-27_11-46.txt`: named steps (executions and legitimate phases) and unclassified transitions, local time |
+| Services | as in capture C: `raas.dnr-workbench.es`, TCP port 5000, and `5g.dnr-workbench.es`, TCP port 443, on the same server |
+
+Capture command, as archived by the operator, with the counters printed by `tcpdump` when it stopped:
+
+```bash
+sudo tcpdump -n -i any -s 0 -w raas_3_completa.pcap
+# 3525080 packets captured, 4411625 packets received by filter, 0 packets dropped by kernel
+```
+
+The difference between the two first counters equals the number of loopback frames: on the `any` pseudo-interface libpcap discards the outgoing copy of each loopback packet.
+
+```bash
+python experiments/revision/unfiltered_session.py --pcap recursos/raas_3_n2n3.pcap \
+    --marks recursos/sesion_2026-11-27_11-46.txt --date 2026-11-27 --utc-offset 1 --work <scratch directory>
+python experiments/revision/validation_session_d.py --pcap <scratch directory>/raas_3_filtered_view.pcap \
+    --marks recursos/sesion_2026-11-27_11-46.txt --date 2026-11-27 --utc-offset 1 --work <scratch directory>
+```
+
+`unfiltered_session.py` applies no model. It writes the view that the filter of captures A to C keeps, groups repeats in both views, pairs every continuation fragment with its first fragment, runs TShark with IPv4 reassembly and compares the fields that the parser reads from the first fragment with the reassembled packet. `validation_session_d.py` is `validation_session.py` with the marks parser of this session; its header lists the three changes, which were fixed before any model output on this session was seen. Two marked executions produced traffic to the experimental service; the third marked interval contains none and is not scored.
+
+| Output (`experiments/revision/results/`) | Content |
+|---|---|
+| `raas_3_acquisition.json` | Views, repeats, fragment pairing, reassembly, parser against reassembled packets, marks against the traffic. |
+| `raas_3_filtered_view_validation_summary.json` | Every number quoted for capture D in Section 4.5 of the revised manuscript. |
+| `raas_3_filtered_view_inner_headers.csv.gz`, `raas_3_filtered_view_period_windows.csv` | Inner headers and two-second windows with labels, features and predictions. |
+| `raas_3_filtered_view_service_annotations.csv`, `raas_3_filtered_view_service_prefix20_10s.csv`, `raas_3_filtered_view_service_predictions.csv` | Connections, features and predictions of the service models. |

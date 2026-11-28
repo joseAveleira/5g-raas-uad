@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.2.0 (November 2026)
+
+Second validation session, added during the peer review of the manuscript. No file of v1.1.0 was changed except the documentation.
+
+- Capture D (27 November 2026), recorded without a capture filter: its N2/N3 view `raas_3_n2n3.pcap`, distributed with the archived release, and its operator marks `recursos/sesion_2026-11-27_11-46.txt`.
+- `experiments/revision/unfiltered_session.py`: views of capture D, repeat grouping, pairing of first fragments and continuations, TShark reassembly and comparison of the parser with the reassembled packets.
+- `experiments/revision/validation_session_d.py`: the two published five-feature models applied once to capture D.
+- Results `experiments/revision/results/raas_3_*`.
+
 ## v1.1.0 (26 November 2026)
 
 Additions made during the peer review of the manuscript. No file of v1.0.0 was changed except the documentation.

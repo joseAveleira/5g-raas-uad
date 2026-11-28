@@ -1,0 +1,42 @@
+SYNCR 4.5.0 · Fecha: 2026-11-27 · Hora local UTC+0100
+
+INICIO y FIN manuales. Las transiciones no tienen clase asignada.
+
+Paso 1: Legítimo real normal (inicial):
+11:47:07.526583 - 11:48:24.635421
+
+Transición sin clasificar (1 → 3):
+11:48:24.635421 - 11:48:40.980754
+
+Paso 3: Ataque D1 (poco peso):
+11:48:40.980754 - 11:50:52.564323
+
+Transición sin clasificar (3 → 2):
+11:50:52.564323 - 11:51:18.577514
+
+Paso 2: HTTPS app: vídeo y descarga:
+11:51:18.577514 - 11:56:50.523348
+
+Transición sin clasificar (2 → 4):
+11:56:50.523348 - 11:57:05.879358
+
+Paso 4: Ataque D2 (mucho peso):
+11:57:05.879358 - 12:04:52.281644
+
+Transición sin clasificar (4 → 6):
+12:04:52.281644 - 12:06:18.153792
+
+Paso 6: Web 5g.dnr-workbench.es: subida/descarga legítima:
+12:06:18.153792 - 12:07:45.846078
+
+Transición sin clasificar (6 → 5):
+12:07:45.846078 - 12:07:58.014650
+
+Paso 5: Ataque D3 (medio peso):
+12:07:58.014650 - 12:11:14.550799
+
+Transición sin clasificar (5 → 1):
+12:11:14.550799 - 12:11:16.733482
+
+Paso 1: Legítimo real normal (final):
+12:11:16.733482 - 12:12:09.015798

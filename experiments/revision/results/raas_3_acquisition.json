@@ -1,0 +1,339 @@
+{
+ "views": {
+  "n2n3_view_records": 413591,
+  "kept_by_the_filter_of_captures_a_to_c": 324795,
+  "removed_by_that_filter": 88796
+ },
+ "n2n3_view": {
+  "file": "raas_3_n2n3.pcap",
+  "sha256": "0b31a6a9308f286cc04e28306c4978b3eadc45ccf14fc5c9f3a086584014863d",
+  "bytes": 319450758,
+  "records": 413591,
+  "duration_s": 1624.031618,
+  "truncated_frames": 0,
+  "byte_identical_repeats_1ms": 206739,
+  "repeat_percent": 49.98633916115196,
+  "representatives": 206852,
+  "sll_type_pairs": {
+   "4->4": 96103,
+   "3->0": 110636
+  },
+  "byte_group_sizes": {
+   "1": 113,
+   "2": 206739
+  },
+  "parser": {
+   "representatives_by_class": {
+    "unfragmented": 118056,
+    "first_fragment": 44398,
+    "non_initial_fragment": 44398
+   },
+   "gtp_inner_observations": 161877,
+   "parse_errors": {},
+   "partial_inner_observations": 44398,
+   "missing_tail_equals_inner_len_minus_1456": 44398,
+   "partial_inner_len": {
+    "min": 1460,
+    "max": 1500
+   },
+   "complete_inner_len_max": 1452,
+   "continuations_paired_with_a_first_fragment": 44398,
+   "continuations_without_first_fragment": 0,
+   "first_fragments_without_continuation": 0,
+   "continuation_length_equals_parser_missing_bytes": 44398,
+   "continuation_offset_equals_first_fragment_payload": 44398,
+   "ue_addresses": [
+    "12.1.1.133",
+    "12.1.1.134",
+    "12.1.1.136",
+    "12.1.1.138"
+   ],
+   "outer_endpoints": {
+    "192.168.70.129>192.168.70.134": 62900,
+    "192.168.70.134>192.168.70.129": 98977
+   }
+  },
+  "tshark_reassembly": {
+   "records": 206852,
+   "reassembled_datagrams": 44398,
+   "reassembled_with_gtp_decoded": 44398,
+   "gtp_decoded_records": 161877,
+   "records_left_as_ip_data": 44398
+  }
+ },
+ "filtered_view": {
+  "file": "raas_3_filtered_view.pcap",
+  "sha256": "47e6df0c236532fe0d60a94758310842ff0474439ee05584eeee18725401a019",
+  "bytes": 311008206,
+  "records": 324795,
+  "duration_s": 1624.031618,
+  "truncated_frames": 0,
+  "byte_identical_repeats_1ms": 162341,
+  "repeat_percent": 49.98260441201373,
+  "representatives": 162454,
+  "sll_type_pairs": {
+   "4->4": 63140,
+   "3->0": 99201
+  },
+  "byte_group_sizes": {
+   "1": 113,
+   "2": 162341
+  },
+  "parser": {
+   "representatives_by_class": {
+    "unfragmented": 118056,
+    "first_fragment": 44398
+   },
+   "gtp_inner_observations": 161877,
+   "parse_errors": {},
+   "partial_inner_observations": 44398,
+   "missing_tail_equals_inner_len_minus_1456": 44398,
+   "partial_inner_len": {
+    "min": 1460,
+    "max": 1500
+   },
+   "complete_inner_len_max": 1452,
+   "continuations_paired_with_a_first_fragment": 0,
+   "continuations_without_first_fragment": 0,
+   "first_fragments_without_continuation": 37683,
+   "continuation_length_equals_parser_missing_bytes": 0,
+   "continuation_offset_equals_first_fragment_payload": 0,
+   "ue_addresses": [
+    "12.1.1.133",
+    "12.1.1.134",
+    "12.1.1.136",
+    "12.1.1.138"
+   ],
+   "outer_endpoints": {
+    "192.168.70.129>192.168.70.134": 62900,
+    "192.168.70.134>192.168.70.129": 98977
+   }
+  },
+  "tshark_reassembly": {
+   "records": 162454,
+   "reassembled_datagrams": 0,
+   "reassembled_with_gtp_decoded": 0,
+   "gtp_decoded_records": 117479,
+   "records_left_as_ip_data": 44398
+  }
+ },
+ "tshark_version": "TShark (Wireshark) 4.6.9 (v4.6.9-0-g2d548b197c75).",
+ "parser_against_reassembled_packets": {
+  "fragmented_packets": 44398,
+  "all_fields_agree": 44398,
+  "agree_inner_src": 44398,
+  "checked_inner_src": 44398,
+  "agree_inner_dst": 44398,
+  "checked_inner_dst": 44398,
+  "agree_inner_length": 44398,
+  "checked_inner_length": 44398,
+  "agree_teid": 44398,
+  "checked_teid": 44398,
+  "agree_ports": 44398,
+  "checked_ports": 44398,
+  "agree_payload_length": 44396,
+  "checked_payload_length": 44396
+ },
+ "capture_first_utc": "2026-11-27T10:45:55.484676+00:00",
+ "steps": [
+  {
+   "name": "Paso 1: Leg\u00edtimo real normal (inicial)",
+   "start_s": 72.042,
+   "stop_s": 149.151,
+   "packets": 42153,
+   "experimental_service_packets": 0,
+   "experimental_service_up_bytes": 0,
+   "benign_service_packets": 0,
+   "benign_service_up_bytes": 0,
+   "benign_service_down_bytes": 0,
+   "experimental_service_by_ue": {},
+   "benign_service_by_ue": {}
+  },
+  {
+   "name": "Transici\u00f3n sin clasificar (1 \u2192 3)",
+   "start_s": 149.151,
+   "stop_s": 165.496,
+   "packets": 1201,
+   "experimental_service_packets": 0,
+   "experimental_service_up_bytes": 0,
+   "benign_service_packets": 0,
+   "benign_service_up_bytes": 0,
+   "benign_service_down_bytes": 0,
+   "experimental_service_by_ue": {},
+   "benign_service_by_ue": {}
+  },
+  {
+   "name": "Paso 3: Ataque D1 (poco peso)",
+   "start_s": 165.496,
+   "stop_s": 297.08,
+   "packets": 12262,
+   "experimental_service_packets": 12202,
+   "experimental_service_up_bytes": 10613598,
+   "benign_service_packets": 0,
+   "benign_service_up_bytes": 0,
+   "benign_service_down_bytes": 0,
+   "experimental_service_by_ue": {
+    "12.1.1.133": 12202
+   },
+   "benign_service_by_ue": {}
+  },
+  {
+   "name": "Transici\u00f3n sin clasificar (3 \u2192 2)",
+   "start_s": 297.08,
+   "stop_s": 323.093,
+   "packets": 160,
+   "experimental_service_packets": 34,
+   "experimental_service_up_bytes": 28568,
+   "benign_service_packets": 0,
+   "benign_service_up_bytes": 0,
+   "benign_service_down_bytes": 0,
+   "experimental_service_by_ue": {
+    "12.1.1.133": 34
+   },
+   "benign_service_by_ue": {}
+  },
+  {
+   "name": "Paso 2: HTTPS app: v\u00eddeo y descarga",
+   "start_s": 323.093,
+   "stop_s": 655.039,
+   "packets": 9830,
+   "experimental_service_packets": 0,
+   "experimental_service_up_bytes": 0,
+   "benign_service_packets": 9472,
+   "benign_service_up_bytes": 8847850,
+   "benign_service_down_bytes": 208282,
+   "experimental_service_by_ue": {},
+   "benign_service_by_ue": {
+    "12.1.1.138": 9472
+   }
+  },
+  {
+   "name": "Transici\u00f3n sin clasificar (2 \u2192 4)",
+   "start_s": 655.039,
+   "stop_s": 670.395,
+   "packets": 71,
+   "experimental_service_packets": 0,
+   "experimental_service_up_bytes": 0,
+   "benign_service_packets": 0,
+   "benign_service_up_bytes": 0,
+   "benign_service_down_bytes": 0,
+   "experimental_service_by_ue": {},
+   "benign_service_by_ue": {}
+  },
+  {
+   "name": "Paso 4: Ataque D2 (mucho peso)",
+   "start_s": 670.395,
+   "stop_s": 1136.797,
+   "packets": 30986,
+   "experimental_service_packets": 30756,
+   "experimental_service_up_bytes": 28232250,
+   "benign_service_packets": 0,
+   "benign_service_up_bytes": 0,
+   "benign_service_down_bytes": 0,
+   "experimental_service_by_ue": {
+    "12.1.1.134": 30756
+   },
+   "benign_service_by_ue": {}
+  },
+  {
+   "name": "Transici\u00f3n sin clasificar (4 \u2192 6)",
+   "start_s": 1136.797,
+   "stop_s": 1222.669,
+   "packets": 170,
+   "experimental_service_packets": 0,
+   "experimental_service_up_bytes": 0,
+   "benign_service_packets": 0,
+   "benign_service_up_bytes": 0,
+   "benign_service_down_bytes": 0,
+   "experimental_service_by_ue": {},
+   "benign_service_by_ue": {}
+  },
+  {
+   "name": "Paso 6: Web 5g.dnr-workbench.es: subida/descarga leg\u00edtima",
+   "start_s": 1222.669,
+   "stop_s": 1310.361,
+   "packets": 12909,
+   "experimental_service_packets": 0,
+   "experimental_service_up_bytes": 0,
+   "benign_service_packets": 9269,
+   "benign_service_up_bytes": 208447,
+   "benign_service_down_bytes": 10984299,
+   "experimental_service_by_ue": {},
+   "benign_service_by_ue": {
+    "12.1.1.133": 9269
+   }
+  },
+  {
+   "name": "Transici\u00f3n sin clasificar (6 \u2192 5)",
+   "start_s": 1310.361,
+   "stop_s": 1322.53,
+   "packets": 12,
+   "experimental_service_packets": 0,
+   "experimental_service_up_bytes": 0,
+   "benign_service_packets": 0,
+   "benign_service_up_bytes": 0,
+   "benign_service_down_bytes": 0,
+   "experimental_service_by_ue": {},
+   "benign_service_by_ue": {}
+  },
+  {
+   "name": "Paso 5: Ataque D3 (medio peso)",
+   "start_s": 1322.53,
+   "stop_s": 1519.066,
+   "packets": 464,
+   "experimental_service_packets": 0,
+   "experimental_service_up_bytes": 0,
+   "benign_service_packets": 3,
+   "benign_service_up_bytes": 104,
+   "benign_service_down_bytes": 52,
+   "experimental_service_by_ue": {},
+   "benign_service_by_ue": {
+    "12.1.1.133": 3
+   }
+  },
+  {
+   "name": "Transici\u00f3n sin clasificar (5 \u2192 1)",
+   "start_s": 1519.066,
+   "stop_s": 1521.249,
+   "packets": 37,
+   "experimental_service_packets": 0,
+   "experimental_service_up_bytes": 0,
+   "benign_service_packets": 0,
+   "benign_service_up_bytes": 0,
+   "benign_service_down_bytes": 0,
+   "experimental_service_by_ue": {},
+   "benign_service_by_ue": {}
+  },
+  {
+   "name": "Paso 1: Leg\u00edtimo real normal (final)",
+   "start_s": 1521.249,
+   "stop_s": 1573.531,
+   "packets": 34379,
+   "experimental_service_packets": 0,
+   "experimental_service_up_bytes": 0,
+   "benign_service_packets": 0,
+   "benign_service_up_bytes": 0,
+   "benign_service_down_bytes": 0,
+   "experimental_service_by_ue": {},
+   "benign_service_by_ue": {}
+  }
+ ],
+ "traffic_by_ue": {
+  "12.1.1.133": {
+   "packets": 55389,
+   "bytes": 46353985
+  },
+  "12.1.1.134": {
+   "packets": 96192,
+   "bytes": 89185028
+  },
+  "12.1.1.136": {
+   "packets": 379,
+   "bytes": 141016
+  },
+  "12.1.1.138": {
+   "packets": 9917,
+   "bytes": 9314426
+  }
+ }
+}

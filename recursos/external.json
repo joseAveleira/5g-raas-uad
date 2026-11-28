@@ -7,6 +7,16 @@
     "original_bytes": 390832326,
     "stored_sha256": "2b5a7696ae27ee797bb0099a2328c3ee160fa060f01899c495ae5e53e888391c",
     "stored_bytes": 184075587,
-    "location": "https://doi.org/10.5281/zenodo.24566750"
+    "location": "https://doi.org/10.5281/zenodo.24635649"
+  },
+  {
+    "file": "raas_3_n2n3.pcap",
+    "role": "N2/N3 view of the unfiltered validation capture (capture D), 27 November 2026",
+    "stored_as": "raas_3_n2n3.pcap.gz",
+    "original_sha256": "0b31a6a9308f286cc04e28306c4978b3eadc45ccf14fc5c9f3a086584014863d",
+    "original_bytes": 319450758,
+    "stored_sha256": "e598549c2d795f91fd7d3375da7e5457ed5760cf44487a3602d12fa8ef6dc393",
+    "stored_bytes": 148212212,
+    "location": "https://doi.org/10.5281/zenodo.24635649"
   }
 ]
